@@ -1,0 +1,52 @@
+/* Google Fonts loaded in HTML heads: Poppins (titles) + Inter (text) */
+:root{
+  --bg:#f6faf9;          /* fondo claro con tono verde-azulado */
+  --surface:#ffffff;
+  --border:#e5e7eb;
+  --text:#0f172a;
+  --muted:#475569;
+  --primary:#2563eb;     /* Azul 600 */
+  --accent:#10b981;      /* Verde (Emerald) */
+  --success:#10b981;     /* Verde */
+  --price:#16a34a;       /* Verde 600 */
+  --shadow: 0 6px 24px rgba(2,6,23,0.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1060px;margin:0 auto;padding:24px}
+.nav{display:flex;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);backdrop-filter:saturate(150%) blur(2px)}
+.logo{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:.2px}
+header h1{font-family:'Poppins',sans-serif;margin:0 0 8px 0}
+section{padding:40px 0;border-bottom:1px dashed var(--border)}
+footer{padding:24px 0;color:var(--muted);font-size:14px}
+.hero{padding:28px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(120deg,#ffffff, #e0f2fe, #ecfdf5);box-shadow:var(--shadow)}
+.hero p{color:var(--muted)}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#dbeafe;color:#1e293b;font-size:12px;border:1px solid #bfdbfe}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--primary);color:#fff;border:1px solid transparent;box-shadow:var(--shadow)}
+.btn:hover{filter:brightness(0.95)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
+.card h3{margin:6px 0 8px 0;font-family:'Poppins',sans-serif}
+.price{color:var(--price);font-weight:700}
+.small{font-size:14px;color:var(--muted)}
+.table-wrap{overflow:auto;border:1px solid var(--border);border-radius:12px;background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:760px}
+caption{caption-side:top;text-align:left;font-weight:700;padding:12px}
+th,td{border:1px solid var(--border);padding:10px}
+thead th{background:#e0f2fe}
+.right{text-align:right}
+.center{text-align:center}
+kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;border:1px solid var(--border);border-bottom-width:2px;border-radius:6px;padding:2px 6px;background:#fff}
+/* Marcos (iframes) */
+.full-h{height:100vh}
+.layout{display:grid;grid-template-columns:260px 1fr;grid-template-rows:1fr}
+.pane{border-left:1px solid var(--border)}
+.pane:first-child{border-left:none}
+.frame{width:100%;height:100%;border:0}
+.nav-mini{padding:16px}
+.nav-mini h4{margin:0 0 10px 0;font-family:'Poppins',sans-serif}
+.nav-mini ul{list-style:none;padding:0;margin:0}
+.nav-mini li{margin:10px 0}
+.tag{font-size:12px;background:#ecfdf5;color:#064e3b;border:1px solid #bbf7d0;border-radius:999px;padding:2px 8px}

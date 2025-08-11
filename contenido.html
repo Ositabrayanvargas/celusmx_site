@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comparativa — CelusMX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="marcos.html">Tienda (marcos)</a>
+        <a href="mailto:ventas@celusmx.com?subject=Consulta%20comparativa">Escríbenos</a>
+      </div>
+      <h1 style="font-family:'Poppins',sans-serif">Comparativa de modelos</h1>
+      <p class="small">Tabla con <strong>alineación</strong>, <strong>colspan</strong> y <strong>rowspan</strong> para estructurar información.</p>
+    </header>
+
+    <div class="table-wrap">
+      <table>
+        <caption>Especificaciones y precios (demo)</caption>
+        <thead>
+          <tr>
+            <th rowspan="2" class="center">Modelo</th>
+            <th rowspan="2" class="center">Pantalla</th>
+            <th rowspan="2" class="center">Almacenamiento</th>
+            <th colspan="2" class="center">Cámara</th>
+            <th colspan="2" class="center">Precio (MXN)</th>
+          </tr>
+          <tr>
+            <th class="center">Trasera</th>
+            <th class="center">Frontal</th>
+            <th class="center">Contado</th>
+            <th class="center">12 MSI</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Celus Pro X</th>
+            <td class="center">6.7” OLED 120Hz</td>
+            <td class="center">256 GB</td>
+            <td class="center">108 MP</td>
+            <td class="center">32 MP</td>
+            <td class="right">$18,999</td>
+            <td class="right">$1,699</td>
+          </tr>
+          <tr>
+            <th rowspan="2">Celus One</th>
+            <td class="center">6.4” AMOLED</td>
+            <td class="center">128 GB</td>
+            <td class="center">64 MP</td>
+            <td class="center">16 MP</td>
+            <td class="right" rowspan="2">$9,499</td>
+            <td class="right" rowspan="2">$849</td>
+          </tr>
+          <tr>
+            <td class="center">—</td>
+            <td class="center">256 GB</td>
+            <td class="center">64 MP</td>
+            <td class="center">16 MP</td>
+          </tr>
+          <tr>
+            <th>Celus Lite</th>
+            <td class="center">6.1” IPS</td>
+            <td class="center">64 GB</td>
+            <td class="center">13 MP</td>
+            <td class="center">8 MP</td>
+            <td class="right">$4,299</td>
+            <td class="right">$399</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="7" class="right"><em>* Precios demostrativos; no corresponden a productos reales.</em></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <p style="margin-top:12px"><a href="index.html">← Volver a inicio</a></p>
+  </div>
+</body>
+</html>
